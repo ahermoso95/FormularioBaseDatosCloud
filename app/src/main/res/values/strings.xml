@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">Formulario Cloud</string>
+    
+    <!-- Formulario -->
+    <string name="formulario_titulo">Nueva Solicitud</string>
+    <string name="label_titulo">Título *</string>
+    <string name="hint_titulo">Ingrese el título (5–60 caracteres)</string>
+    <string name="label_descripcion">Descripción *</string>
+    <string name="hint_descripcion">Describa su solicitud (20–500 caracteres)</string>
+    <string name="label_categoria">Categoría *</string>
+    <string name="hint_categoria">Seleccione una categoría</string>
+    <string name="label_prioridad">Prioridad *</string>
+    <string name="hint_prioridad">Seleccione la prioridad (1–5)</string>
+    <string name="label_email">Email *</string>
+    <string name="hint_email">correo@ejemplo.com</string>
+    <string name="btn_enviar">Enviar Solicitud</string>
+    <string name="btn_ver_solicitudes">Ver Mis Solicitudes</string>
+    
+    <!-- Listado -->
+    <string name="listado_titulo">Mis Solicitudes</string>
+    <string name="empty_state_title">No hay solicitudes</string>
+    <string name="empty_state_message">Aún no has enviado ninguna solicitud.\nVuelve al formulario para crear una.</string>
+    <string name="error_state_title">Error al cargar</string>
+    <string name="btn_retry">Reintentar</string>
+    
+    <!-- Estados -->
+    <string name="estado_enviando">Enviando…</string>
+    <string name="estado_enviado">¡Enviado!</string>
+    <string name="estado_error">Error</string>
+    
+    <!-- Mensajes de validación -->
+    <string name="error_titulo_vacio">El título es obligatorio</string>
+    <string name="error_titulo_corto">Mínimo 5 caracteres</string>
+    <string name="error_titulo_largo">Máximo 60 caracteres</string>
+    <string name="error_descripcion_vacia">La descripción es obligatoria</string>
+    <string name="error_descripcion_corta">Mínimo 20 caracteres</string>
+    <string name="error_descripcion_larga">Máximo 500 caracteres</string>
+    <string name="error_categoria_vacia">Seleccione una categoría</string>
+    <string name="error_prioridad_vacia">Seleccione una prioridad</string>
+    <string name="error_email_vacio">El email es obligatorio</string>
+    <string name="error_email_invalido">Email inválido</string>
+    
+    <!-- Mensajes de éxito -->
+    <string name="success_solicitud_enviada">Solicitud enviada correctamente</string>
+    
+    <!-- Mensajes de error amigables -->
+    <!-- Errores de red -->
+    <string name="error_sin_conexion_titulo">Sin Conexión a Internet</string>
+    <string name="error_sin_conexion_mensaje">No pudimos conectar con el servidor porque no hay conexión a internet. Verifica tu conexión WiFi o datos móviles e intenta nuevamente.</string>
+    <string name="error_sin_conexion_corto">Sin conexión a internet. Verifica tu conexión.</string>
+    
+    <!-- Errores de servidor -->
+    <string name="error_servidor_titulo">Servidor No Disponible</string>
+    <string name="error_servidor_mensaje">El servidor no está disponible en este momento. Por favor, intenta más tarde.</string>
+    <string name="error_servidor_corto">Servidor no disponible. Intenta más tarde.</string>
+    
+    <!-- Errores de validación -->
+    <string name="error_validacion_titulo">Datos Inválidos</string>
+    <string name="error_validacion_mensaje">Los datos ingresados no son válidos. Por favor, verifica el formulario y vuelve a intentar.</string>
+    <string name="error_validacion_corto">Datos inválidos. Verifica el formulario.</string>
+    
+    <!-- Errores de permisos -->
+    <string name="error_permisos_titulo">Error de Autenticación</string>
+    <string name="error_permisos_mensaje">Hay un problema con la autenticación. Por favor, contacta al administrador del sistema.</string>
+    <string name="error_permisos_corto">Error de autenticación. Contacta al administrador.</string>
+    
+    <!-- Errores desconocidos -->
+    <string name="error_desconocido_titulo">Error Inesperado</string>
+    <string name="error_desconocido_mensaje">Ocurrió un error inesperado. Por favor, intenta nuevamente.</string>
+    <string name="error_desconocido_corto">Error inesperado. Intenta nuevamente.</string>
+    
+    <!-- Botones de diálogo -->
+    <string name="btn_reintentar">Reintentar</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="btn_aceptar">Aceptar</string>
+    
+    <!-- Caracteres restantes -->
+    <string name="caracteres_formato">%d / %d caracteres</string>
+</resources>

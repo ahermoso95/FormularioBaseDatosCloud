@@ -1,0 +1,67 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Cloud -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30
+            C48,30 43,33 40,37
+            C38,36 36,35 33,35
+            C26,35 20,41 20,48
+            C20,48.5 20,49 20.1,49.5
+            C16,51 13,55 13,60
+            C13,66 18,71 24,71
+            L76,71
+            C82,71 87,66 87,60
+            C87,55 84,51 80,49.5
+            C80,49 80,48.5 80,48
+            C80,38 72,30 62,30
+            C59,30 56,31 54,32
+            Z"/>
+    
+    <!-- Upload Arrow -->
+    <path
+        android:fillColor="#5E4FD1"
+        android:pathData="M54,42
+            L54,58
+            M48,48
+            L54,42
+            L60,48"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeColor="#5E4FD1"/>
+    
+    <!-- Document -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,65
+            L38,90
+            C38,92 39,93 41,93
+            L67,93
+            C69,93 70,92 70,90
+            L70,72
+            L62,72
+            C60,72 59,71 59,69
+            L59,65
+            Z
+            M61,65
+            L61,69
+            C61,70 61,71 62,71
+            L70,71
+            Z"/>
+    
+    <!-- Document lines -->
+    <path
+        android:fillColor="#D1C9F5"
+        android:pathData="M43,75 L60,75
+            M43,79 L65,79
+            M43,83 L65,83
+            M43,87 L60,87"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeColor="#D1C9F5"/>
+</vector>

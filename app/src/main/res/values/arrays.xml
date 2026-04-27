@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Categorías para el formulario -->
+    <string-array name="categorias">
+        <item>Soporte Técnico</item>
+        <item>Consulta General</item>
+        <item>Sugerencia</item>
+        <item>Problema</item>
+        <item>Solicitud de Información</item>
+        <item>Otro</item>
+    </string-array>
+
+    <!-- Prioridades del 1 al 5 -->
+    <string-array name="prioridades">
+        <item>1 - Muy Alta</item>
+        <item>2 - Alta</item>
+        <item>3 - Media</item>
+        <item>4 - Baja</item>
+        <item>5 - Muy Baja</item>
+    </string-array>
+</resources>

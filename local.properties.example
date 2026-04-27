@@ -1,0 +1,13 @@
+## This file is a template for local.properties
+# Copy this file to 'local.properties' and fill in your own values
+# 
+# IMPORTANT: local.properties should NEVER be committed to version control
+# as it contains sensitive information specific to your local environment
+
+# Android SDK location (automatically set by Android Studio)
+sdk.dir=/path/to/your/android/sdk
+
+# Credenciales de Supabase
+# Obtén estas credenciales desde tu proyecto en https://supabase.com
+supabase.url=YOUR_SUPABASE_URL_HERE
+supabase.key=YOUR_SUPABASE_ANON_KEY_HERE
